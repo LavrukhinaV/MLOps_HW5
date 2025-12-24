@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Airflow
+config/
+# Логи Airflow
+logs/
+airflow-logs/
+
+# Локальная БД Airflow
+airflow.db
+
+# PID-файлы
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# Конфиги и локальные состояния
+airflow.cfg
+webserver_config.py
+
+# Docker
+# Env-файлы с секретами
+.env
+
+# Docker runtime data
+docker-data/
+
+# Terraform
+**/.terraform/*
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/terraform/generated_dev.txt
+
+# CI / IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
