@@ -1,13 +1,13 @@
 from __future__ import annotations
 
-import os
 import logging
+import os
 from datetime import datetime
 
 import requests
 from airflow import DAG
-from airflow.operators.python import PythonOperator, BranchPythonOperator
 from airflow.operators.empty import EmptyOperator
+from airflow.operators.python import BranchPythonOperator, PythonOperator
 
 log = logging.getLogger(__name__)
 
