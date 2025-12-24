@@ -22,9 +22,10 @@ jobs:
       - name: Ruff check
         run: ruff check .
 
-      # валидируем синтаксис Python-файла DAG
+      # валидируем синтаксис Python-файлов в dags/
       - name: DAG syntax check
-        run: python - <<'PY'
+        run: |
+          python - <<PY
           import ast
           import pathlib
 
@@ -36,7 +37,7 @@ jobs:
           for f in py_files:
               ast.parse(f.read_text(encoding="utf-8"))
               print(f"OK: {f}")
-        PY
+          PY
 
   terraform-validate:
     runs-on: ubuntu-latest
